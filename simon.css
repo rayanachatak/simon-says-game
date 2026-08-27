@@ -1,0 +1,47 @@
+h1{
+    text-align: center;
+}
+p{
+    text-align: center;
+   font-weight:bolder;
+}
+.div1{
+
+    border: solid 5px black;
+    height: 10rem;
+    width:150px;
+    margin: 12px;
+    border-radius:12px;
+ 
+    
+}
+
+.box_container{
+    display:flex;
+    justify-content: center;
+}
+.pink{
+    background-color:rgb(177, 67, 85) ;
+
+}
+.green{
+    background-color:rgb(45, 93, 112) ;
+
+}
+.orange{
+    background-color: rgb(226, 118, 51);
+
+}
+.blue{
+    background-color: rgb(72, 105, 180);
+
+}
+.flash{
+    background-color: rgba(206, 204, 204, 0.966);
+   
+}
+.user{
+    background-color: pink;
+}
+
+
